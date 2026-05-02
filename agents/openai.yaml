@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文思维教练"
+  short_description: "用于工作生活复杂问题的中文结构化思考决策与行动导航"
+  default_prompt: "Use $thinking-coach-zh 帮我梳理一个工作或生活中的复杂问题。"
